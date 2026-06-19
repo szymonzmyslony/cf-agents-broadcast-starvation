@@ -1,0 +1,15 @@
+{
+  "name": "cf-agents-broadcast-starvation",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-02-24",
+  "compatibility_flags": ["nodejs_compat"],
+  "durable_objects": {
+    "bindings": [
+      { "name": "ROOT", "class_name": "Root" },
+      { "name": "STREAMER", "class_name": "Streamer" }
+    ]
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["Root", "Streamer"] }
+  ]
+}
